@@ -1039,7 +1039,6 @@ button {
 }
 
 
-
 .about-icon {
 
   display: grid;
@@ -1079,7 +1078,6 @@ button {
   margin-bottom: 10px;
 
 }
-
 
 
 .about-card p,
@@ -2436,9 +2434,6 @@ button {
 }
 
 
-
-
-
   .reveal {
 
     opacity: 1;
@@ -2446,3 +2441,60 @@ button {
     transform: none;
 
   }
+
+
+/* PIXORA PROJECT PREVIEW */
+
+.pixora-preview {
+    background: #EDE5D8;
+    padding: 15px;
+}
+
+.pixora-design {
+    background: #EDE5D8;
+    padding: 18px 12px;
+    min-height: 180px;
+    color: #292A25;
+}
+
+.pixora-heading {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.pixora-subtitle {
+    font-size: 8px;
+    letter-spacing: 3px;
+    text-align: center;
+    margin-top: 5px;
+    color: #77766D;
+}
+
+.pixora-artworks {
+    display: flex;
+    gap: 9px;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.pixora-art {
+    width: 30%;
+    height: 85px;
+    border-radius: 4px;
+}
+
+.art-one {
+    background: linear-gradient(145deg, #C8795D, #E5B69A);
+}
+
+.art-two {
+    background: linear-gradient(145deg, #A7AD91, #D8DCCB);
+}
+
+.art-three {
+    background: linear-gradient(145deg, #B8A18A, #E5D1B8);
+}
+
+
