@@ -2497,4 +2497,86 @@ button {
     background: linear-gradient(145deg, #B8A18A, #E5D1B8);
 }
 
+/* NEON ORBIT PROJECT PREVIEW */
 
+.orbit-preview {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 50% 42%,
+        rgba(111, 65, 255, 0.38),
+        transparent 38%),
+        linear-gradient(145deg, #171039, #090b20 75%);
+}
+
+.orbit-scene {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: grid;
+    place-items: center;
+}
+
+.orbit-planet {
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle at 30% 28%,
+        #c7b8ff,
+        #7950e8 35%,
+        #33206f 72%,
+        #100b32);
+    box-shadow:
+        0 0 25px rgba(145, 105, 255, 0.8),
+        0 0 60px rgba(103, 72, 255, 0.35);
+    z-index: 2;
+}
+
+.orbit-ring {
+    position: absolute;
+    width: 175px;
+    height: 65px;
+    border: 1px solid rgba(190, 168, 255, 0.75);
+    border-radius: 50%;
+    transform: rotate(-25deg);
+}
+
+.ring-two {
+    width: 150px;
+    height: 50px;
+    transform: rotate(35deg);
+    border-color: rgba(103, 232, 249, 0.55);
+}
+
+.orbit-preview-title {
+    position: absolute;
+    bottom: 13px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    z-index: 3;
+}
+
+.orbit-preview-title span {
+    color: #b8a6ff;
+    font-size: 0.58rem;
+    letter-spacing: 2px;
+}
+
+.orbit-preview-title h3 {
+    color: #fff;
+    font-family: var(--heading);
+    font-size: 1.3rem;
+    letter-spacing: 3px;
+    margin: 3px 0;
+}
+
+.orbit-preview-title p {
+    color: #9ba7c9;
+    font-size: 0.55rem;
+    letter-spacing: 3px;
+}
